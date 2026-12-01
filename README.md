@@ -10,7 +10,7 @@ synthetic and invented for practice.
 | Day | Topic | File |
 |---|---|---|
 | 1 | f-strings and format specs (printed patient vitals line) | `day01_fstrings.py` |
-| 2 | int vs float, arithmetic, // and % (dose per kg, BMI) | — |
+| 2 | int vs float, arithmetic, // and % (dose per kg, BMI) | `day02_int_float.py` |
 | 3 | strings, slicing, split (parsing "HR:72,BP:120/80") | — |
 | 4 | lists (hourly temperature readings) | — |
 | 5 | for loops and enumerate (walking through vitals) | — |
@@ -45,5 +45,6 @@ synthetic and invented for practice.
 | Day | Date | Topic | Result |
 |---|---|---|---|
 | 1 | 2026-11-29 | f-strings and format specs (printed patient vitals line) | correct |
+| 2 | 2026-11-30 | int vs float, arithmetic, // and % (dose per kg, BMI) | correct |
 
 Days 1-4 complete. Next up: Day 5, for loops and enumerate.
