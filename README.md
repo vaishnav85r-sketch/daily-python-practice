@@ -1,7 +1,7 @@
 # Daily Python Practice
 
 Thirty days of Python practice for AI & Data Science / medical engineering,
-one topic and one exercise a day. Every file in this repo is the exercise as I
+one exercise a day, with two topics sharing the day from Day 6. Every file in this repo is the exercise as I
 wrote it, with the exact output it prints. All patients, doses and readings are
 synthetic and invented for practice.
 
@@ -14,31 +14,21 @@ synthetic and invented for practice.
 | 3 | strings: indexing, slicing, split (parsing "HR:72,BP:120/80") | `day03_strings.py` |
 | 4 | lists: indexing, append, remove, sort (hourly readings) | `day04_lists.py` |
 | 5 | list comprehensions and nested lists (abnormal readings only) | `day05_list_comprehensions.py` |
-| 6 | tuples: immutability, packing and unpacking | — |
-| 7 | dictionaries: keys, get, update, iteration | — |
-| 8 | sets: union, intersection, difference, de-duplication | — |
-| 9 | functions: def, parameters, return, scope | — |
-| 10 | if / elif / else and loops inside functions | — |
-| 11 | file handling I: open, read, readlines, with-block | — |
-| 12 | file handling II: write, append, modes, csv module | — |
-| 13 | try / except and validation around files | — |
-| 14 | linear search | — |
-| 15 | pseudocode, counting comparisons, O(n) vs O(n squared) | — |
-| 16 | bubble sort: swap logic and pass counting | — |
-| 17 | binary search on a sorted list | — |
-| 18 | recursion I: base case and call stack | — |
-| 19 | recursion II: Fibonacci, recursion vs iteration cost | — |
-| 20 | classes and objects: __init__, attributes, methods | — |
-| 21 | encapsulation: private attributes, getters, setters | — |
-| 22 | inheritance: base and derived classes, super() | — |
-| 23 | polymorphism: method overriding, duck typing | — |
-| 24 | standard libraries: math, random, statistics, datetime, os | — |
-| 25 | numpy I: arrays, shape, dtype, indexing and slicing | — |
-| 26 | numpy II: vectorised maths, mean and std, boolean masks | — |
-| 27 | pandas I: Series, DataFrame, read_csv, head, info | — |
-| 28 | pandas II: boolean filtering, groupby, missing data | — |
-| 29 | matplotlib: line, bar and scatter plots with labels | — |
-| 30 | seaborn: distributions, countplot, heatmap | — |
+| 6 | tuples + dictionaries: immutability, packing/unpacking, get, update | `day06_tuples_dictionaries.py` |
+| 7 | sets + functions: union, intersection, def, parameters, return, scope | — |
+| 8 | if / elif / else + loops inside functions | — |
+| 9 | file handling I + II: open, read, readlines, write, append, csv | — |
+| 10 | try / except and validation + linear search | — |
+| 11 | pseudocode, counting comparisons, O(n) vs O(n squared) + bubble sort | — |
+| 12 | binary search + recursion I: base case and call stack | — |
+| 13 | recursion II: Fibonacci, recursion vs iteration + classes and objects | — |
+| 14 | encapsulation + inheritance | — |
+| 15 | polymorphism + standard libraries: math, random, statistics, os | — |
+| 16 | numpy I + II: arrays, shape, dtype, slicing, vectorised maths, masks | — |
+| 17 | pandas I + II: Series, DataFrame, read_csv, filter, groupby, missing data | — |
+| 18 | matplotlib + seaborn: line, bar, scatter, distributions, heatmap | — |
+
+Two topics a day from Day 6, still one day number and one exercise. The track closes at Day 18.
 
 ## Progress
 
@@ -49,9 +39,10 @@ synthetic and invented for practice.
 | 3 | 2026-12-01 | strings, slicing, split (parsing "HR:72,BP:120/80") | correct |
 | 4 | 2026-12-01 | lists (hourly temperature readings) | correct |
 | 5 | 2026-12-03 | list comprehensions and nested lists (abnormal SpO2 readings) | correct |
+| 6 | 2026-12-04 | tuples + dictionaries (ward bed occupancy, .get on a missing ward) | correct |
 
-Days 1-5 complete. The 30-day plan now follows 24AIM101 (Computational Thinking,
-Programming & Problem Solving): the syllabus, my Laboratory Record of Exercises 1-17,
-and my class notebooks. From Day 6 the pace is two topics a day.
+Days 1-6 complete. The plan follows 24AIM101 (Computational Thinking, Programming &
+Problem Solving): the syllabus, my Laboratory Record of Exercises 1-17, and my class
+notebooks. From Day 6 the pace is two topics a day - one day number, one exercise.
 
-Next up: Day 6-7, tuples then dictionaries.
+Next up: Day 7, sets and functions.
