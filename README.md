@@ -17,7 +17,7 @@ synthetic and invented for practice.
 | 6 | tuples + dictionaries: immutability, packing/unpacking, get, update | `day06_tuples_dictionaries.py` |
 | 7 | sets + functions: union, intersection, def, parameters, return, scope | `day07_functions.py` |
 | 8 | if / elif / else + loops inside functions: thresholds in order, collect vs first match | `day08_functions_conditions.py` |
-| 9 | file handling I + II: open, read, readlines, write, append, csv | — |
+| 9 | file handling I + II: open, read, readlines, write, append, csv | `day09_file_handling.py` |
 | 10 | try / except and validation + linear search | — |
 | 11 | pseudocode, counting comparisons, O(n) vs O(n squared) + bubble sort | — |
 | 12 | binary search + recursion I: base case and call stack | — |
@@ -42,9 +42,10 @@ Two topics a day from Day 6, still one day number and one exercise. The track cl
 | 6 | 2026-12-04 | tuples + dictionaries (ward bed occupancy, .get on a missing ward) | correct |
 | 7 | 2026-12-06 | sets + functions (shared sample IDs, unique count) | correct |
 | 8 | 2026-12-07 | if / elif / else + loops inside functions (fever report, first high) | correct |
+| 9 | 2026-12-08 | file handling: write readings, read back, filter above 100 into a new file, count them | correct |
 
-Days 1-8 complete. The plan follows 24AIM101 (Computational Thinking, Programming &
+Days 1-9 complete. The plan follows 24AIM101 (Computational Thinking, Programming &
 Problem Solving): the syllabus, my Laboratory Record of Exercises 1-17, and my class
 notebooks. From Day 6 the pace is two topics a day - one day number, one exercise.
 
-Next up: Day 9, file handling (open, read, readlines, write, append, csv).
+Next up: Day 10, try / except and validation + linear search.
