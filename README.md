@@ -44,9 +44,10 @@ Two topics a day from Day 6, still one day number and one exercise. The track cl
 | 8 | 2026-12-07 | if / elif / else + loops inside functions (fever report, first high) | correct |
 | 9 | 2026-12-08 | file handling: write readings, read back, filter above 100 into a new file, count them | correct |
 | 10 | 2026-12-12 | try / except validation + linear search (clean SpO2 strings, count skips, position of first reading below the limit) | correct |
+| 11 | 2026-12-13 | pseudocode + algorithm cost (counting comparisons) and bubble sort (respiratory-rate readings sorted highest to lowest, 15 comparisons) | correct |
 
-Days 1-10 complete. The plan follows 24AIM101 (Computational Thinking, Programming &
+Days 1-11 complete. The plan follows 24AIM101 (Computational Thinking, Programming &
 Problem Solving): the syllabus, my Laboratory Record of Exercises 1-17, and my class
 notebooks. From Day 6 the pace is two topics a day - one day number, one exercise.
 
-Next up: Day 11, pseudocode and algorithm cost + bubble sort.
+Next up: Day 12, binary search + recursion I (base case, call stack).
