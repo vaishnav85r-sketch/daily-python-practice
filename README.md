@@ -19,8 +19,8 @@ synthetic and invented for practice.
 | 8 | if / elif / else + loops inside functions: thresholds in order, collect vs first match | `day08_functions_conditions.py` |
 | 9 | file handling I + II: open, read, readlines, write, append, csv | `day09_file_handling.py` |
 | 10 | try / except and validation + linear search | `day10_try_except_search.py` |
-| 11 | pseudocode, counting comparisons, O(n) vs O(n squared) + bubble sort | — |
-| 12 | binary search + recursion I: base case and call stack | — |
+| 11 | pseudocode, counting comparisons, O(n) vs O(n squared) + bubble sort | `day11_bubble_sort.py` |
+| 12 | binary search + recursion I: base case and call stack | `day12_binary_search_recursion.py` |
 | 13 | recursion II: Fibonacci, recursion vs iteration + classes and objects | — |
 | 14 | encapsulation + inheritance | — |
 | 15 | polymorphism + standard libraries: math, random, statistics, os | — |
@@ -45,9 +45,10 @@ Two topics a day from Day 6, still one day number and one exercise. The track cl
 | 9 | 2026-12-08 | file handling: write readings, read back, filter above 100 into a new file, count them | correct |
 | 10 | 2026-12-12 | try / except validation + linear search (clean SpO2 strings, count skips, position of first reading below the limit) | correct |
 | 11 | 2026-12-13 | pseudocode + algorithm cost (counting comparisons) and bubble sort (respiratory-rate readings sorted highest to lowest, 15 comparisons) | correct |
+| 12 | 2026-12-14 | binary search + recursion I (sorted sample IDs, index of 1178, -1 for a missing ID, 4 halvings for 16 samples) | correct |
 
-Days 1-11 complete. The plan follows 24AIM101 (Computational Thinking, Programming &
+Days 1-12 complete. The plan follows 24AIM101 (Computational Thinking, Programming &
 Problem Solving): the syllabus, my Laboratory Record of Exercises 1-17, and my class
 notebooks. From Day 6 the pace is two topics a day - one day number, one exercise.
 
-Next up: Day 12, binary search + recursion I (base case, call stack).
+Next up: Day 13, recursion II (Fibonacci, recursion vs iteration) + classes and objects.
