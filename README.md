@@ -21,7 +21,7 @@ synthetic and invented for practice.
 | 10 | try / except and validation + linear search | `day10_try_except_search.py` |
 | 11 | pseudocode, counting comparisons, O(n) vs O(n squared) + bubble sort | `day11_bubble_sort.py` |
 | 12 | binary search + recursion I: base case and call stack | `day12_binary_search_recursion.py` |
-| 13 | recursion II: Fibonacci, recursion vs iteration + classes and objects | — |
+| 13 | recursion II: Fibonacci, recursion vs iteration + classes and objects | `day13_recursion_classes.py` |
 | 14 | encapsulation + inheritance | — |
 | 15 | polymorphism + standard libraries: math, random, statistics, os | — |
 | 16 | numpy I + II: arrays, shape, dtype, slicing, vectorised maths, masks | — |
@@ -46,9 +46,10 @@ Two topics a day from Day 6, still one day number and one exercise. The track cl
 | 10 | 2026-12-12 | try / except validation + linear search (clean SpO2 strings, count skips, position of first reading below the limit) | correct |
 | 11 | 2026-12-13 | pseudocode + algorithm cost (counting comparisons) and bubble sort (respiratory-rate readings sorted highest to lowest, 15 comparisons) | correct |
 | 12 | 2026-12-14 | binary search + recursion I (sorted sample IDs, index of 1178, -1 for a missing ID, 4 halvings for 16 samples) | correct |
+| 13 | 2026-12-15 | recursion II + classes and objects (BatchPlanner: recursive Fibonacci counting its own calls, iterative version, 144 vs 144, 465 calls) | correct |
 
-Days 1-12 complete. The plan follows 24AIM101 (Computational Thinking, Programming &
+Days 1-13 complete. The plan follows 24AIM101 (Computational Thinking, Programming &
 Problem Solving): the syllabus, my Laboratory Record of Exercises 1-17, and my class
 notebooks. From Day 6 the pace is two topics a day - one day number, one exercise.
 
-Next up: Day 13, recursion II (Fibonacci, recursion vs iteration) + classes and objects.
+Next up: Day 14, encapsulation + inheritance.
