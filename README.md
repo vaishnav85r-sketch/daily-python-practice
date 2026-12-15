@@ -120,9 +120,9 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 8 | 2026-12-07 | if / elif / else + loops in functions | correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7535604221254057984) |
 | 9 | 2026-12-08 | file handling: write, read back, filter | correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7535950972830015488) |
 | 10 | 2026-12-12 | try / except validation + linear search | correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7537498269027971072) |
-| 11 | 2026-12-13 | algorithm cost, counting comparisons, bubble sort | correct | — |
-| 12 | 2026-12-14 | binary search + recursion I | correct | — |
-| 13 | 2026-12-15 | recursion II + classes and objects | correct | — |
+| 11 | 2026-12-13 | algorithm cost, counting comparisons, bubble sort | correct | [post](https://lnkd.in/p/gD9TsDmw) |
+| 12 | 2026-12-14 | binary search + recursion I | correct | [post](https://lnkd.in/p/gPpFqgeq) |
+| 13 | 2026-12-15 | recursion II + classes and objects | correct | [post](https://lnkd.in/p/gy8fHysy) |
 
 Days 1–13 complete, every file run and its output checked.
 
