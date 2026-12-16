@@ -9,8 +9,8 @@ then show that a rejected value never reaches the object.
 
 Output:
 Rejected --> SpO2: 55 outside 70 - 100
-SpO2=96
-HeartRate=112
+SpO2 = 96
+HeartRate = 112
 tachycardia
 96
 """
@@ -35,7 +35,7 @@ class vital:
     self._value = v
 
   def __str__(self):
-    return self.name + "=" + str(self.value)
+    return self.name + " = " + str(self.value)
 
 class SpO2(vital):
   low, high = 70, 100
@@ -50,7 +50,7 @@ class HeartRate(vital):
     super().__init__("HeartRate", value)
 
   def __str__(self):
-    return self.name + "=" + str(self.value)
+    return self.name + " = " + str(self.value)
 
   def status(self):
     if self.value > 100:
