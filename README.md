@@ -124,7 +124,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 11 | 2026-12-13 | algorithm cost, counting comparisons, bubble sort | correct | [post](https://lnkd.in/p/gD9TsDmw) |
 | 12 | 2026-12-14 | binary search + recursion I | correct | [post](https://lnkd.in/p/gPpFqgeq) |
 | 13 | 2026-12-15 | recursion II + classes and objects | correct | [post](https://lnkd.in/p/gy8fHysy) |
-| 14 | 2026-12-16 | encapsulation + inheritance | correct | — |
+| 14 | 2026-12-16 | encapsulation + inheritance | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539031061872197632) |
 
 Days 1–14 complete, every file run and its output checked.
 
