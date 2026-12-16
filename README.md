@@ -3,10 +3,10 @@
 # Daily Python Practice
 
 One exercise a day, written from scratch, with the exact output it prints.
-AI & Data Science · medical engineering examples · Day 13 of 18
+AI & Data Science · medical engineering examples · Day 14 of 18
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Progress](https://img.shields.io/badge/Progress-13%20%2F%2018%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
+[![Progress](https://img.shields.io/badge/Progress-14%20%2F%2018%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![Focus](https://img.shields.io/badge/Focus-Medical%20AI%20%C2%B7%20Data%20Science-blue?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daily%20post-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishnav-nivas-s-438b57431)
 
@@ -86,7 +86,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 
 ---
 
-## Days 1–13
+## Days 1–14
 
 | Day | Topic | File |
 |:---:|---|---|
@@ -103,6 +103,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 11 | pseudocode, counting comparisons, O(n) vs O(n²) + bubble sort | [`day11_bubble_sort.py`](./day11_bubble_sort.py) |
 | 12 | binary search + recursion I: base case and call stack | [`day12_binary_search_recursion.py`](./day12_binary_search_recursion.py) |
 | 13 | recursion II: Fibonacci, recursion vs iteration + classes | [`day13_recursion_classes.py`](./day13_recursion_classes.py) |
+| 14 | encapsulation (properties, getters, setters) + inheritance (`super()`) | [`day14_encapsulation_inheritance.py`](./day14_encapsulation_inheritance.py) |
 
 ---
 
@@ -123,16 +124,16 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 11 | 2026-12-13 | algorithm cost, counting comparisons, bubble sort | correct | [post](https://lnkd.in/p/gD9TsDmw) |
 | 12 | 2026-12-14 | binary search + recursion I | correct | [post](https://lnkd.in/p/gPpFqgeq) |
 | 13 | 2026-12-15 | recursion II + classes and objects | correct | [post](https://lnkd.in/p/gy8fHysy) |
+| 14 | 2026-12-16 | encapsulation + inheritance | correct | — |
 
-Days 1–13 complete, every file run and its output checked.
+Days 1–14 complete, every file run and its output checked.
 
 ---
 
-## Planned — Days 14–18
+## Planned — Days 15–18
 
 | Day | Topic |
 |:---:|---|
-| 14 | encapsulation + inheritance |
 | 15 | polymorphism + standard libraries: `math`, `random`, `statistics`, `os` |
 | 16 | numpy: arrays, shape, dtype, slicing, vectorised maths, masks |
 | 17 | pandas: Series, DataFrame, `read_csv`, filter, groupby, missing data |
@@ -153,7 +154,7 @@ version had two `NameError` mistakes worth remembering.
 ```bash
 git clone https://github.com/vaishnav85r-sketch/daily-python-practice.git
 cd daily-python-practice
-python3 day13_recursion_classes.py
+python3 day14_encapsulation_inheritance.py
 ```
 
 Pure standard library — no installs needed.
