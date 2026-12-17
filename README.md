@@ -3,10 +3,10 @@
 # Daily Python Practice
 
 One exercise a day, written from scratch, with the exact output it prints.
-AI & Data Science · medical engineering examples · Day 14 of 18
+AI & Data Science · medical engineering examples · Day 15 of 18
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Progress](https://img.shields.io/badge/Progress-14%20%2F%2018%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
+[![Progress](https://img.shields.io/badge/Progress-15%20%2F%2018%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![Focus](https://img.shields.io/badge/Focus-Medical%20AI%20%C2%B7%20Data%20Science-blue?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daily%20post-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishnav-nivas-s-438b57431)
 
@@ -86,7 +86,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 
 ---
 
-## Days 1–14
+## Days 1–15
 
 | Day | Topic | File |
 |:---:|---|---|
@@ -104,6 +104,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 12 | binary search + recursion I: base case and call stack | [`day12_binary_search_recursion.py`](./day12_binary_search_recursion.py) |
 | 13 | recursion II: Fibonacci, recursion vs iteration + classes | [`day13_recursion_classes.py`](./day13_recursion_classes.py) |
 | 14 | encapsulation (properties, getters, setters) + inheritance (`super()`) | [`day14_encapsulation_inheritance.py`](./day14_encapsulation_inheritance.py) |
+| 15 | polymorphism (method overriding, duck typing) + `statistics`, `math` | [`day15_polymorphism_libraries.py`](./day15_polymorphism_libraries.py) |
 
 ---
 
@@ -125,16 +126,16 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 12 | 2026-12-14 | binary search + recursion I | correct | [post](https://lnkd.in/p/gPpFqgeq) |
 | 13 | 2026-12-15 | recursion II + classes and objects | correct | [post](https://lnkd.in/p/gy8fHysy) |
 | 14 | 2026-12-16 | encapsulation + inheritance | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539031061872197632) |
+| 15 | 2026-12-17 | polymorphism + standard libraries | correct | — |
 
-Days 1–14 complete, every file run and its output checked.
+Days 1–15 complete, every file run and its output checked.
 
 ---
 
-## Planned — Days 15–18
+## Planned — Days 16–18
 
 | Day | Topic |
 |:---:|---|
-| 15 | polymorphism + standard libraries: `math`, `random`, `statistics`, `os` |
 | 16 | numpy: arrays, shape, dtype, slicing, vectorised maths, masks |
 | 17 | pandas: Series, DataFrame, `read_csv`, filter, groupby, missing data |
 | 18 | matplotlib + seaborn: line, bar, scatter, distributions, heatmap |
