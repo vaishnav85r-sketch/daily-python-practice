@@ -128,7 +128,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 13 | 2026-12-15 | recursion II + classes and objects | correct | [post](https://lnkd.in/p/gy8fHysy) |
 | 14 | 2026-12-16 | encapsulation + inheritance | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539031061872197632) |
 | 15 | 2026-12-17 | polymorphism + standard libraries | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539247673946787840) |
-| 16 | 2026-12-18 | numpy: arrays, shape, dtype, slicing, masks | correct | — |
+| 16 | 2026-12-18 | numpy: arrays, shape, dtype, slicing, masks | correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7539696111649927168) |
 
 Days 1–16 complete, every file run and its output checked.
 
