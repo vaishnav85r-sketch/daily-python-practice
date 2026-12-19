@@ -1,0 +1,4 @@
+# Third-party packages imported by the exercises in this repository.
+# Derived from the actual import statements in the .py files.
+# Everything else used here (math, statistics) ships with the Python standard library.
+numpy
