@@ -2,3 +2,4 @@
 # Derived from the actual import statements in the .py files.
 # Everything else used here (math, statistics) ships with the Python standard library.
 numpy
+pandas
