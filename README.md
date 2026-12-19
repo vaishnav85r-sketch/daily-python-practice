@@ -130,7 +130,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 14 | 2026-12-16 | encapsulation + inheritance | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539031061872197632) |
 | 15 | 2026-12-17 | polymorphism + standard libraries | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539247673946787840) |
 | 16 | 2026-12-18 | numpy: arrays, shape, dtype, slicing, masks | correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7539696111649927168) |
-| 17 | 2026-12-19 | pandas: filtering, groupby, missing data | correct | — |
+| 17 | 2026-12-19 | pandas: filtering, groupby, missing data | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539930446542041088) |
 
 Days 1–17 complete, every file run and its output checked.
 
