@@ -132,7 +132,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 15 | 2026-12-17 | polymorphism + standard libraries | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539247673946787840) |
 | 16 | 2026-12-18 | numpy: arrays, shape, dtype, slicing, masks | correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7539696111649927168) |
 | 17 | 2026-12-19 | pandas: filtering, groupby, missing data | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539930446542041088) |
-| 18 | 2026-12-20 | matplotlib + seaborn: bar, line, heatmap | correct | — |
+| 18 | 2026-12-20 | matplotlib + seaborn: bar, line, heatmap | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540358754324819968) |
 
 Days 1–18 complete, every file run and its output checked.
 
