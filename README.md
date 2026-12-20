@@ -3,10 +3,10 @@
 # Daily Python Practice
 
 One exercise a day, written from scratch, with the exact output it prints.
-AI & Data Science · medical engineering examples · Day 17 of 18
+AI & Data Science · medical engineering examples · Day 18 of 18
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Progress](https://img.shields.io/badge/Progress-17%20%2F%2018%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
+[![Progress](https://img.shields.io/badge/Progress-18%20%2F%2018%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![Focus](https://img.shields.io/badge/Focus-Medical%20AI%20%C2%B7%20Data%20Science-blue?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daily%20post-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishnav-nivas-s-438b57431)
 
@@ -86,7 +86,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 
 ---
 
-## Days 1–17
+## Days 1–18
 
 | Day | Topic | File |
 |:---:|---|---|
@@ -107,6 +107,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 15 | polymorphism (method overriding, duck typing) + `statistics`, `math` | [`day15_polymorphism_libraries.py`](./day15_polymorphism_libraries.py) |
 | 16 | numpy: arrays, shape, dtype, slicing, vectorised maths, boolean masks | [`day16_numpy_arrays.py`](./day16_numpy_arrays.py) |
 | 17 | pandas: DataFrame, `head`/`shape`, boolean filtering, `groupby`, missing data | [`day17_pandas.py`](./day17_pandas.py) |
+| 18 | matplotlib + seaborn: bar chart, line plot with legend, heatmap, argmax lookup | [`day18_matplotlib_seaborn.py`](./day18_matplotlib_seaborn.py) |
 
 ---
 
@@ -131,16 +132,9 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 15 | 2026-12-17 | polymorphism + standard libraries | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539247673946787840) |
 | 16 | 2026-12-18 | numpy: arrays, shape, dtype, slicing, masks | correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7539696111649927168) |
 | 17 | 2026-12-19 | pandas: filtering, groupby, missing data | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539930446542041088) |
+| 18 | 2026-12-20 | matplotlib + seaborn: bar, line, heatmap | correct | — |
 
-Days 1–17 complete, every file run and its output checked.
-
----
-
-## Planned — Day 18
-
-| Day | Topic |
-|:---:|---|
-| 18 | matplotlib + seaborn: line, bar, scatter, distributions, heatmap |
+Days 1–18 complete, every file run and its output checked.
 
 ---
 
