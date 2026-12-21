@@ -134,7 +134,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 16 | 2026-12-18 | numpy: arrays, shape, dtype, slicing, masks | correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7539696111649927168) |
 | 17 | 2026-12-19 | pandas: filtering, groupby, missing data | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539930446542041088) |
 | 18 | 2026-12-20 | matplotlib + seaborn: bar, line, heatmap | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540358754324819968) |
-| 19 | 2026-12-21 | UML class diagram + Observer pattern | correct | — |
+| 19 | 2026-12-21 | UML class diagram + Observer pattern | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540836258126917632) |
 
 Days 1–19 complete, every file run and its output checked.
 
