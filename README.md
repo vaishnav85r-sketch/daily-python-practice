@@ -3,10 +3,10 @@
 # Daily Python Practice
 
 One exercise a day, written from scratch, with the exact output it prints.
-AI & Data Science · medical engineering examples · Day 18 of 18
+AI & Data Science · medical engineering examples · Day 19
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Progress](https://img.shields.io/badge/Progress-18%20%2F%2018%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
+[![Progress](https://img.shields.io/badge/Progress-19%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![Focus](https://img.shields.io/badge/Focus-Medical%20AI%20%C2%B7%20Data%20Science-blue?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daily%20post-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishnav-nivas-s-438b57431)
 
@@ -32,7 +32,7 @@ with the code and its output as the proof.
 | **Syllabus** | 24AIM101 — Computational Thinking, Programming & Problem Solving |
 | **Started** | 29 November 2026 |
 | **Pace** | One exercise a day; two topics a day from Day 6 |
-| **Track** | 18 days, closes at Day 18 |
+| **Track** | 18 days for 24AIM101, then the syllabus track from Day 19 (24AIM141) |
 | **Daily post** | [LinkedIn](https://www.linkedin.com/in/vaishnav-nivas-s-438b57431) |
 
 ---
@@ -86,7 +86,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 
 ---
 
-## Days 1–18
+## Days 1–19
 
 | Day | Topic | File |
 |:---:|---|---|
@@ -108,6 +108,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 16 | numpy: arrays, shape, dtype, slicing, vectorised maths, boolean masks | [`day16_numpy_arrays.py`](./day16_numpy_arrays.py) |
 | 17 | pandas: DataFrame, `head`/`shape`, boolean filtering, `groupby`, missing data | [`day17_pandas.py`](./day17_pandas.py) |
 | 18 | matplotlib + seaborn: bar chart, line plot with legend, heatmap, argmax lookup | [`day18_matplotlib_seaborn.py`](./day18_matplotlib_seaborn.py) |
+| 19 | UML class diagram + Observer pattern: interface, subject, two observers, `detach` | [`day19_uml_observer.py`](./day19_uml_observer.py) |
 
 ---
 
@@ -133,8 +134,9 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 16 | 2026-12-18 | numpy: arrays, shape, dtype, slicing, masks | correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7539696111649927168) |
 | 17 | 2026-12-19 | pandas: filtering, groupby, missing data | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539930446542041088) |
 | 18 | 2026-12-20 | matplotlib + seaborn: bar, line, heatmap | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540358754324819968) |
+| 19 | 2026-12-21 | UML class diagram + Observer pattern | correct | — |
 
-Days 1–18 complete, every file run and its output checked.
+Days 1–19 complete, every file run and its output checked.
 
 ---
 
