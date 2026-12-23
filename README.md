@@ -109,6 +109,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 17 | pandas: DataFrame, `head`/`shape`, boolean filtering, `groupby`, missing data | [`day17_pandas.py`](./day17_pandas.py) |
 | 18 | matplotlib + seaborn: bar chart, line plot with legend, heatmap, argmax lookup | [`day18_matplotlib_seaborn.py`](./day18_matplotlib_seaborn.py) |
 | 19 | UML class diagram + Observer pattern: interface, subject, two observers, `detach` | [`day19_uml_observer.py`](./day19_uml_observer.py) |
+| 20 | Command pattern: command interface, receiver (`InfusionPump`), concrete command, invoker (`NurseStation`) | [`day20_command_pattern.py`](./day20_command_pattern.py) |
 
 ---
 
@@ -135,6 +136,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 17 | 2026-12-19 | pandas: filtering, groupby, missing data | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539930446542041088) |
 | 18 | 2026-12-20 | matplotlib + seaborn: bar, line, heatmap | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540358754324819968) |
 | 19 | 2026-12-21 | UML class diagram + Observer pattern | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540836258126917632) |
+| 20 | 2026-12-23 | Command pattern: receiver, command, invoker | correct | — |
 
 Days 1–19 complete, every file run and its output checked.
 
