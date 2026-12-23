@@ -136,7 +136,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 17 | 2026-12-19 | pandas: filtering, groupby, missing data | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539930446542041088) |
 | 18 | 2026-12-20 | matplotlib + seaborn: bar, line, heatmap | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540358754324819968) |
 | 19 | 2026-12-21 | UML class diagram + Observer pattern | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540836258126917632) |
-| 20 | 2026-12-23 | Command pattern: receiver, command, invoker | correct | — |
+| 20 | 2026-12-23 | Command pattern: receiver, command, invoker | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541497146806636545) |
 
 Days 1–19 complete, every file run and its output checked.
 
