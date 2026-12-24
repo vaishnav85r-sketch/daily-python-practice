@@ -138,7 +138,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 18 | 2026-12-20 | matplotlib + seaborn: bar, line, heatmap | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540358754324819968) |
 | 19 | 2026-12-21 | UML class diagram + Observer pattern | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540836258126917632) |
 | 20 | 2026-12-23 | Command pattern: receiver, command, invoker | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541497146806636545) |
-| 21 | 2026-12-24 | generators: `yield`, lazy evaluation, memory | correct | — |
+| 21 | 2026-12-24 | generators: `yield`, lazy evaluation, memory | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541813315854065664) |
 
 Days 1–21 complete, every file run and its output checked.
 
