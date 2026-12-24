@@ -3,10 +3,10 @@
 # Daily Python Practice
 
 One exercise a day, written from scratch, with the exact output it prints.
-AI & Data Science · medical engineering examples · Day 19
+AI & Data Science · medical engineering examples · Day 21
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Progress](https://img.shields.io/badge/Progress-19%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
+[![Progress](https://img.shields.io/badge/Progress-21%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![Focus](https://img.shields.io/badge/Focus-Medical%20AI%20%C2%B7%20Data%20Science-blue?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daily%20post-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishnav-nivas-s-438b57431)
 
@@ -32,7 +32,7 @@ with the code and its output as the proof.
 | **Syllabus** | 24AIM101 — Computational Thinking, Programming & Problem Solving |
 | **Started** | 29 November 2026 |
 | **Pace** | One exercise a day; two topics a day from Day 6 |
-| **Track** | 18 days for 24AIM101, then the syllabus track from Day 19 (24AIM141) |
+| **Track** | 18 days for 24AIM101, Days 19-20 on 24AIM141, then an off-syllabus track from Day 21 (generators, decorators, scikit-learn) |
 | **Daily post** | [LinkedIn](https://www.linkedin.com/in/vaishnav-nivas-s-438b57431) |
 
 ---
@@ -86,7 +86,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 
 ---
 
-## Days 1–19
+## Days 1–21
 
 | Day | Topic | File |
 |:---:|---|---|
@@ -110,6 +110,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 18 | matplotlib + seaborn: bar chart, line plot with legend, heatmap, argmax lookup | [`day18_matplotlib_seaborn.py`](./day18_matplotlib_seaborn.py) |
 | 19 | UML class diagram + Observer pattern: interface, subject, two observers, `detach` | [`day19_uml_observer.py`](./day19_uml_observer.py) |
 | 20 | Command pattern: command interface, receiver (`InfusionPump`), concrete command, invoker (`NurseStation`) | [`day20_command_pattern.py`](./day20_command_pattern.py) |
+| 21 | generators: `yield`, lazy evaluation, memory | [`day21_generators.py`](./day21_generators.py) |
 
 ---
 
@@ -137,8 +138,9 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 18 | 2026-12-20 | matplotlib + seaborn: bar, line, heatmap | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540358754324819968) |
 | 19 | 2026-12-21 | UML class diagram + Observer pattern | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540836258126917632) |
 | 20 | 2026-12-23 | Command pattern: receiver, command, invoker | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541497146806636545) |
+| 21 | 2026-12-24 | generators: `yield`, lazy evaluation, memory | correct | — |
 
-Days 1–19 complete, every file run and its output checked.
+Days 1–21 complete, every file run and its output checked.
 
 ---
 
