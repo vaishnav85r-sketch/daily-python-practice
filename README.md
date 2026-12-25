@@ -3,10 +3,10 @@
 # Daily Python Practice
 
 One exercise a day, written from scratch, with the exact output it prints.
-AI & Data Science · medical engineering examples · Day 21
+AI & Data Science · medical engineering examples · Day 22
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Progress](https://img.shields.io/badge/Progress-21%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
+[![Progress](https://img.shields.io/badge/Progress-22%20days-brightgreen?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![Focus](https://img.shields.io/badge/Focus-Medical%20AI%20%C2%B7%20Data%20Science-blue?style=for-the-badge)](https://github.com/vaishnav85r-sketch/daily-python-practice)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daily%20post-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishnav-nivas-s-438b57431)
 
@@ -111,6 +111,7 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 19 | UML class diagram + Observer pattern: interface, subject, two observers, `detach` | [`day19_uml_observer.py`](./day19_uml_observer.py) |
 | 20 | Command pattern: command interface, receiver (`InfusionPump`), concrete command, invoker (`NurseStation`) | [`day20_command_pattern.py`](./day20_command_pattern.py) |
 | 21 | generators: `yield`, lazy evaluation, memory | [`day21_generators.py`](./day21_generators.py) |
+| 22 | closures and decorators: wrapper function, `@` syntax, `*args`/`**kwargs` | [`day22_decorators.py`](./day22_decorators.py) |
 
 ---
 
@@ -139,8 +140,9 @@ Full file: [`day13_recursion_classes.py`](./day13_recursion_classes.py)
 | 19 | 2026-12-21 | UML class diagram + Observer pattern | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540836258126917632) |
 | 20 | 2026-12-23 | Command pattern: receiver, command, invoker | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541497146806636545) |
 | 21 | 2026-12-24 | generators: `yield`, lazy evaluation, memory | correct | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541813315854065664) |
+| 22 | 2026-12-25 | closures and decorators: wrapper, `@`, `*args` | correct | — |
 
-Days 1–21 complete, every file run and its output checked.
+Days 1–22 complete, every file run and its output checked.
 
 ---
 
